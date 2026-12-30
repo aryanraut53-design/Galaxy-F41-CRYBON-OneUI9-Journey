@@ -1,0 +1,94 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Galaxy F41 running CRYBON 4.1" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Device-Galaxy%20F41%20(SM--F415F)-1f6feb?style=for-the-badge" alt="Galaxy F41">
+  <img src="https://img.shields.io/badge/ROM-Vought%20CRYBON%204.1-38bdf8?style=for-the-badge" alt="CRYBON 4.1">
+  <img src="https://img.shields.io/badge/One%20UI-9.0-7dd3fc?style=for-the-badge" alt="One UI 9.0">
+  <img src="https://img.shields.io/badge/Android-17-3ddc84?style=for-the-badge" alt="Android 17">
+</p>
+
+# 🧊 Galaxy F41 × CRYBON 4.1 — My Little Porting Journey
+
+Hi, I'm **Aryan** from Nepal. I'm not a professional developer — just a curious
+"vibe coder" who loves tinkering with phones. This repo is my humble log of
+how I got **Vought Project CRYBON Edition 4.1** (One UI 9.0 / Android 17)
+running on my **Samsung Galaxy F41**, a phone Samsung left behind on
+Android 12 / One UI 4.1.
+
+I'm sharing this because maybe it helps another F41 / Exynos 9611 owner who
+feels stuck. Please read the warnings before trying anything. 🙏
+
+---
+
+## 📱 My device
+
+| | |
+|---|---|
+| Device | Samsung Galaxy F41 (SM-F415F) |
+| Chipset | Exynos 9611 |
+| ROM | Vought Project — CRYBON Edition V4.1 |
+| One UI | 9.0 |
+| Android | 17 |
+| Kernel | LongPlus (f41) |
+| Device identity shown | Galaxy A57 5G (spoofed by the ROM) |
+
+## 🌧️ The honest story
+
+CRYBON 4.1 was **not made for the F41**. When I first flashed it, it simply
+would not boot. For **5 days** I kept modifying **super** and **vendor**
+files, flashing, failing, restoring, and trying again.
+
+The hardest parts for me were:
+
+1. **Getting it to boot at all** — most attempts ended in bootloops.
+2. **Fixing vendor for adaptive clock** — this took a lot of trial and error.
+
+I almost gave up many times. But slowly, one small fix at a time, it booted.
+Then dual SIM worked. Then it became my daily driver. That moment honestly
+felt amazing. 🥹
+
+> I'm still learning. If you know a cleaner or safer way to do any of this,
+> please teach me — issues and pull requests are very welcome.
+
+## 🧭 What I learned
+
+- Same chipset ≠ same phone. The F41 and A51 share the Exynos 9611, but
+  partitions, vendor blobs, camera and battery details still differ.
+- **super** and **vendor** are where most porting pain lives.
+- Always keep stock firmware ready. Odin saved me more than once.
+- Patience is a real flashing tool. Five days of it, in my case.
+
+## ⚠️ Please read before flashing anything
+
+- This is **my personal journey log**, not an official guide and not
+  affiliated with Samsung or the Vought Project team.
+- Unlocking the bootloader **wipes your phone** and **trips Knox
+  permanently**. Samsung Wallet / Samsung Pass will not work again.
+- Banking apps and Play Integrity are **not guaranteed**.
+- Flashing wrong files can **brick your device**. Back up everything and
+  keep your stock firmware + Odin ready before you start.
+- Everything you do is at your own risk. I can't take responsibility for
+  damaged devices or lost data.
+
+## 🙏 Credits & thanks
+
+- **Vought Project team** — for CRYBON Edition and the Exynos 9611 work.
+  Please support the original project: https://voughtproject.github.io/
+- The Exynos 9611 community (A51 / M21 / M31 / F41 owners) whose posts and
+  files helped me understand what I was doing.
+- Everyone who answered beginner questions patiently. Thank you.
+
+## 🌱 What's next
+
+- [ ] Document my exact super/vendor changes step by step
+- [ ] List what works / what doesn't (camera, VoLTE, fingerprint, battery…)
+- [ ] Add screenshots (with personal info hidden 😅)
+- [ ] Try SATURN edition and compare honestly
+
+---
+
+<p align="center">
+  <i>Made with patience, bootloops, and hope — by a non-tech vibe coder who refused to give up.</i> 💙
+</p>
