@@ -94,8 +94,13 @@ bootloops. Timing is cruel. But honestly, I don't regret it — anyone can
 flash a zip, but I learned how this stuff actually works by doing it the
 hard way. This repo exists because of those 5 days.
 
-Still deciding: flash official SATURN, or stay on my hand-made CRYBON out
-of pure pride? 💙
+**My decision: staying on CRYBON.** 🧊
+
+SATURN is V1.0, its daily-driver stability on F41 is still unconfirmed,
+and switching means a full wipe. My hand-made CRYBON 4.1 already works as
+my daily driver — and honestly, after 5 days of fighting for it, I'm not
+leaving it that easily. Maybe I'll test SATURN later when the community
+reports come in. For now, CRYBON is home. 💙
 
 ## 🌱 What's next
 
