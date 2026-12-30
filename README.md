@@ -80,6 +80,23 @@ felt amazing. 🥹
   files helped me understand what I was doing.
 - Everyone who answered beginner questions patiently. Thank you.
 
+## 💀 The plot twist
+
+Two days after I finally got CRYBON 4.1 booting on my F41, the Vought
+Project team released **SATURN Edition V1.0 Stable with official F41
+support** (S24 FE base, One UI 9.0, Full Galaxy AI, Secure Folder,
+AppLock, Battery Health…).
+
+Their flash guide? Format data → flash ROM.zip → reboot. Three steps. 😭
+
+Meanwhile I had spent 5 days modifying super and vendor files and fighting
+bootloops. Timing is cruel. But honestly, I don't regret it — anyone can
+flash a zip, but I learned how this stuff actually works by doing it the
+hard way. This repo exists because of those 5 days.
+
+Still deciding: flash official SATURN, or stay on my hand-made CRYBON out
+of pure pride? 💙
+
 ## 🌱 What's next
 
 - [ ] Document my exact super/vendor changes step by step
