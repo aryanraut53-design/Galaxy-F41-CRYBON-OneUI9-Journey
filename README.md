@@ -94,20 +94,45 @@ bootloops. Timing is cruel. But honestly, I don't regret it — anyone can
 flash a zip, but I learned how this stuff actually works by doing it the
 hard way. This repo exists because of those 5 days.
 
-**My decision: staying on CRYBON.** 🧊
+**My first decision: staying on CRYBON.** 🧊
 
-SATURN is V1.0, its daily-driver stability on F41 is still unconfirmed,
-and switching means a full wipe. My hand-made CRYBON 4.1 already works as
-my daily driver — and honestly, after 5 days of fighting for it, I'm not
-leaving it that easily. Maybe I'll test SATURN later when the community
-reports come in. For now, CRYBON is home. 💙
+SATURN is V1.0, its daily-driver stability on F41 was still unconfirmed,
+and switching means a full wipe. My hand-made CRYBON 4.1 already worked as
+my daily driver — and honestly, after 5 days of fighting for it, I wasn't
+leaving it that easily.
+
+## 🪐 Update (31 Dec 2026): I switched to SATURN
+
+Plot twist again. After a few days as my daily driver, CRYBON started
+**overheating** and the **battery would suddenly drain**. A phone you
+can't trust to last the day is not a daily driver, no matter how much
+love went into porting it.
+
+So on **31 December 2026** I backed everything up, kept my CRYBON files
+safe for rollback, and flashed **SATURN Edition V1.0** on the F41.
+
+Current setup now:
+
+| | |
+|---|---|
+| ROM | Vought Project — SATURN Edition V1.0 |
+| One UI | 9.0 |
+| Android | 17 |
+| Kernel | Long+ (4.14.358) |
+| Baseband | F415F (correct F41 baseband) |
+
+I'm now testing heat and battery honestly against CRYBON — idle drain,
+screen-on drain, charging heat, camera heat. Results and a fair
+CRYBON vs SATURN comparison will be added here. If SATURN is worse,
+CRYBON is one flash away. Either way, the F41 lives on. 💙
 
 ## 🌱 What's next
 
 - [ ] Document my exact super/vendor changes step by step
 - [ ] List what works / what doesn't (camera, VoLTE, fingerprint, battery…)
 - [ ] Add screenshots (with personal info hidden 😅)
-- [ ] Try SATURN edition and compare honestly
+- [x] Try SATURN edition (flashed 31 Dec 2026)
+- [ ] Compare CRYBON vs SATURN honestly (heat, battery, camera, daily use)
 
 ---
 
